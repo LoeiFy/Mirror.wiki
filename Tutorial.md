@@ -13,6 +13,7 @@ $ sudo npm install Mirror -g
 ```bash
 $ cd blog
 $ mirror init
+```
 
 or
 
