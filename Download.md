@@ -29,4 +29,4 @@ window.config = {"title":"","user":"","repository":"","authors":"","perpage":"",
 ...
 ```
 
-Save the `index.html`, and everything is done
+Save the `index.html`, push all files to `gh-pages` branch and everything is done
