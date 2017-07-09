@@ -35,7 +35,7 @@ title:
 user:
 
 # issue repository: your issues repository, the issues is the blog content
-repo:
+repository:
 
 # multi-authors, the user name above is included in
 # multi-authors must be separated by ',' 
