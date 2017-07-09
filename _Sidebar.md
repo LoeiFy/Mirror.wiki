@@ -1,0 +1,4 @@
+- [Versions](https://github.com/LoeiFy/Mirror/wiki/Versions)
+- [Tutorial](https://github.com/LoeiFy/Mirror/wiki/Tutorial)
+- [Download](https://github.com/LoeiFy/Mirror/wiki/Download)
+- [Development](https://github.com/LoeiFy/Mirror/wiki/Development)
