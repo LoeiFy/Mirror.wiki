@@ -61,3 +61,11 @@ $ mirror build
 ### pulish your blog
 
 just push all files to `gh-pages` branch, and you can also add the domain in `CNAME`
+
+## Example
+
+The Blog: http://mirror.am0200.com/
+
+The Site Repo: https://github.com/LoeiFy/Mirror/tree/gh-pages
+
+The Content Issues: https://github.com/LoeiFy/Recordum/issues
