@@ -1,10 +1,6 @@
 ### Start
 
-0. Fork and install modules
-
-```bash
-$ npm install
-```
+0. Fork and install modules `$ npm install`
 
 1. Get your [token](https://github.com/LoeiFy/Mirror/wiki/Token)
 
