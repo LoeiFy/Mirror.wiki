@@ -1,6 +1,6 @@
 ## Install
 
-install via [Node.js](https://nodejs.org)
+Install via [Node.js](https://nodejs.org), not installed Node.js ? go [here](https://github.com/LoeiFy/Mirror/wiki/Download)
 
 ```bash
 $ sudo npm install Mirror -g
@@ -23,9 +23,7 @@ $ mirror init blog
 
 ### configure your blog
 
-**first get your token**
-
-modify `config.yml`
+Get your [token](https://github.com/LoeiFy/Mirror/wiki/Token) first, and modify `config.yml`
 
 ```yml
 # site title
@@ -51,6 +49,8 @@ token:
 # posts per page
 perpage: 10
 ```
+
+An example of the [config](https://github.com/LoeiFy/Mirror/wiki/Config-example)
 
 ### build your blog
 
