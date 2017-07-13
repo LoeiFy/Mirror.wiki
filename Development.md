@@ -4,7 +4,7 @@
 
 1. Get your [token](https://github.com/LoeiFy/Mirror/wiki/Token)
 
-2. Rename `config.sample.js` to `config.js`, and set the values
+2. Copy `config.sample.js` to `config.js`, and set the values
 
 ### Development
 
