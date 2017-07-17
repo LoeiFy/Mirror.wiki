@@ -4,7 +4,7 @@
 
 1. Get your [token](https://github.com/LoeiFy/Mirror/wiki/Token)
 
-2. Copy `config.sample.js` to `config.js`, and set the values
+2. Copy `src/config.sample.js` to `src/config.js`, and set the values
 
 ### Development
 
@@ -13,17 +13,18 @@ The files
 ```
 ├── LICENSE
 ├── README.md
-├── config.sample.js            /* the blog config */
+├── bin
+│   ├── mirror.js               /* node cli */
+│   └── zip.js
 ├── dist                        /* build files */
-│   ├── build.f431db64.js
+│   ├── build.fce125d9.js
 │   ├── favicon.ico
 │   └── index.html
-├── favicon.ico
-├── mirror.js                   /* node cli */
-├── mirror.zip
 ├── package.json
 ├── postcss.config.js
-├── src                         /* build entry */
+├── release
+│   └── mirror.zip
+├── src
 │   ├── api                     /* GrapgQL API request */
 │   │   ├── comments.js
 │   │   ├── error.js
@@ -33,9 +34,12 @@ The files
 │   │   ├── issues.js
 │   │   ├── loader.js
 │   │   └── user.js
-│   ├── index.html              /* index template */
+│   ├── config.js               /* the config */
+│   ├── config.sample.js
+│   ├── favicon.ico
+│   ├── index.html
 │   ├── index.js                /* main entry */
-│   ├── router                  /* page router */
+│   ├── router
 │   │   ├── index.js
 │   │   └── params.js
 │   ├── style                   /* styles(postcss) */
@@ -54,23 +58,22 @@ The files
 │   │   ├── email.svg
 │   │   ├── github.svg
 │   │   └── link.svg
-│   ├── template                /* html template */
+│   ├── template
 │   │   ├── comments.js
 │   │   ├── footer.js
 │   │   ├── issue.js
 │   │   ├── issues.js
 │   │   └── user.js
 │   └── util
-│       ├── diff.js             /* get object diff */
-│       ├── observer.js         /* detect data change */
+│       ├── diff.js
+│       ├── observer.js
 │       ├── posts.js
 │       ├── time.js
 │       ├── title.js
 │       └── transition.js
-├── webpack.config.js
-└── zip.js
+└── webpack.config.js
 
-8 directories, 50 files
+10 directories, 51 files
 ```
 
 ### Local test
@@ -81,7 +84,7 @@ $ npm start
 
 Local server: http://127.0.0.1:1234
 
-You can change the `port` in `webpack.config.js`
+You can change the `port` in `package.json`
 
 ### Build
 
