@@ -1,6 +1,6 @@
 You can download the latest release of `Mirror` and configure quickly
 
-Get the latest release [here](https://github.com/LoeiFy/Mirror/raw/master/mirror.zip)
+Get the latest release [here](https://github.com/LoeiFy/Mirror/raw/master/release/mirror.zip)
 
 ### Configure
 
@@ -29,4 +29,4 @@ window.config = {"title":"","user":"","repository":"","authors":"","perpage":"",
 ...
 ```
 
-Save the `index.html`, push all files to `gh-pages` branch and everything is done
+Save the `index.html`, push all files to `gh-pages` branch and everything done
