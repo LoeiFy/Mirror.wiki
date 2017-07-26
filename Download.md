@@ -13,17 +13,18 @@ Open the `index.html`, and modify it
 /*
 **
 ** blog config here
+** if organization repository, set 'organization' to true
 ** token should be separated by '#'.
 ** example: 5#c31bffc137f44faf7efcs4544da827g7ca2cfeaa
 ** muti-authors should be separated by ','. and the user is included in.
 ** example: october,author0
 **
 ** example:
-** window.config = {"title":"Mirror","user":"LoeiFy","repository":"Recordum","authors":"","perpage":"7","token":"5#c31bffc137f44faf7efcs4544da827g7ca2cfeaa"}
+** window.config = {"organization":false,"title":"Mirror","user":"LoeiFy","repository":"Recordum","authors":"","perpage":"7","token":"5#c31bffc137f44faf7efcs4544da827g7ca2cfeaa"}
 **
 */
 
-window.config = {"title":"","user":"","repository":"","authors":"","perpage":"","token":""}
+window.config = {"organization":false,"title":"","user":"","repository":"","authors":"","perpage":"","token":""}
 </script>
 
 ...
