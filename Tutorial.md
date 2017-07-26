@@ -26,13 +26,17 @@ $ mirror init blog
 Get your [token](https://github.com/LoeiFy/Mirror/wiki/Token) first, and modify `config.yml`
 
 ```yml
+# is a organization repository
+organization: false
+
 # site title
 title:
 
-# github user: your github username
+# user name or organization name
 user:
 
 # issue repository: your issues repository, the issues is the blog content
+# set 'organization' to true, if it is a organization repository
 repository:
 
 # multi-authors, the user name above is included in
