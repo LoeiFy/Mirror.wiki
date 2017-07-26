@@ -1,6 +1,9 @@
 This is an example for `config.yml`
 
 ```yml
+# is a organization repository
+organization: false
+
 # site title
 title: Mirror
 
