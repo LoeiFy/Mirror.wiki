@@ -17,7 +17,7 @@ The files
 │   ├── mirror.js               /* node cli */
 │   └── zip.js
 ├── dist                        /* build files */
-│   ├── build.fce125d9.js
+│   ├── build.4ba29b9e.js
 │   ├── favicon.ico
 │   └── index.html
 ├── package.json
@@ -32,13 +32,15 @@ The files
 │   │   ├── index.js
 │   │   ├── issue.js
 │   │   ├── issues.js
-│   │   ├── loader.js
 │   │   └── user.js
 │   ├── config.js               /* the config */
 │   ├── config.sample.js
 │   ├── favicon.ico
 │   ├── index.html
 │   ├── index.js                /* main entry */
+│   ├── observer
+│   │   ├── diff.js
+│   │   └── index.js
 │   ├── router
 │   │   ├── index.js
 │   │   └── params.js
@@ -58,22 +60,24 @@ The files
 │   │   ├── email.svg
 │   │   ├── github.svg
 │   │   └── link.svg
+│   ├── switch
+│   │   ├── index.js
+│   │   └── sleep.js
 │   ├── template
 │   │   ├── comments.js
+│   │   ├── filter.js
 │   │   ├── footer.js
+│   │   ├── index.js
 │   │   ├── issue.js
 │   │   ├── issues.js
+│   │   ├── time.js
+│   │   ├── title.js
 │   │   └── user.js
 │   └── util
-│       ├── diff.js
-│       ├── observer.js
-│       ├── posts.js
-│       ├── time.js
-│       ├── title.js
-│       └── transition.js
+│       └── index.js
 └── webpack.config.js
 
-10 directories, 51 files
+12 directories, 53 files
 ```
 
 ### Local test
