@@ -26,8 +26,13 @@ $ mirror init blog
 Get your [token](https://github.com/LoeiFy/Mirror/wiki/Token) first, and modify `config.yml`
 
 ```yml
-# is a organization repository
+# organization repository (?)
 organization: false
+
+# post order
+# order by create time" or "update time"
+# 'UPDATED_AT' or 'CREATED_AT'
+order: 'UPDATED_AT'
 
 # site title
 title:
