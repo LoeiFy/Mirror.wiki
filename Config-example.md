@@ -4,6 +4,11 @@ This is an example for `config.yml`
 # is a organization repository
 organization: false
 
+# post order
+# order by create time" or "update time"
+# 'UPDATED_AT' or 'CREATED_AT'
+order: 'UPDATED_AT'
+
 # site title
 title: Mirror
 
