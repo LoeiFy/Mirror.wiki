@@ -12,15 +12,15 @@
 
 **not** other framework
 
-### Local test
+### Dev
 
 ```bash
 $ npm start
 ```
 
-Local server: http://127.0.0.1:1234
+local server: http://127.0.0.1:1234
 
-You can change the `port` in `package.json`
+you can change the `port` in `package.json`
 
 ### Build
 
