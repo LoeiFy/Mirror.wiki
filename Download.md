@@ -1,4 +1,4 @@
-You can download the latest release of `Mirror` and configure quickly
+You can download and use the latest release of `Mirror`
 
 Get the latest release [here](https://github.com/LoeiFy/Mirror/raw/master/release/mirror.zip)
 
