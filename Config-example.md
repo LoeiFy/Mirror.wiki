@@ -1,7 +1,7 @@
 An example of `config.yml`
 
 ```yml
-# is a organization repository
+# is a organization repository ?
 organization: false
 
 # post order
