@@ -1,4 +1,4 @@
-This is an example for `config.yml`
+An example of `config.yml`
 
 ```yml
 # is a organization repository
