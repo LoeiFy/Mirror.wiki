@@ -10,8 +10,6 @@
 
 `ES6` `PostCSS` `GraphQL` `webpack` `axios` `babel`
 
-**not** other framework
-
 ### Dev
 
 ```bash
