@@ -3,6 +3,7 @@
 Install via [Node.js](https://nodejs.org), not installed Node.js ? go [here](https://github.com/LoeiFy/Mirror/wiki/Download)
 
 ```bash
+# it is `Mirror`, not `mirror`
 $ sudo npm install Mirror -g
 ```
 
