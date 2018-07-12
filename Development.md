@@ -28,7 +28,7 @@ $ npm run build
 
 ### Test
 
-`ESLint` `Airbnb JavaScript Style`
+`ESLint`
 
 ```bash
 $ npm t
