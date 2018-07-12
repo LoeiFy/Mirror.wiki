@@ -8,7 +8,7 @@
 
 ## Development
 
-`ES6` `PostCSS` `GraphQL` `webpack` `axios` `babel`
+`ES6` `PostCSS` `GraphQL`
 
 ### Dev
 
@@ -28,7 +28,7 @@ $ npm run build
 
 ### Test
 
-`ESLint` `Airbnb JavaScript Style` `puppeteer` `mocha` `power-assert`
+`ESLint` `Airbnb JavaScript Style`
 
 ```bash
 $ npm t
