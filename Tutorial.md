@@ -4,7 +4,7 @@ Install via [Node.js](https://nodejs.org), not installed Node.js ? go [here](htt
 
 ```bash
 # it is Mirror, not mirror
-$ sudo npm install Mirror -g
+$ npm install Mirror -g
 ```
 
 ## Usage
