@@ -1,6 +1,6 @@
 ### Mirror
 
-A blog tool powered by GitHub. Write your blog on GitHub issues.
+A blogging tool powered by GitHub. Write your blog on GitHub issues.
 
 ### Quick Navigation
 
