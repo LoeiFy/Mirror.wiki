@@ -1,41 +1,26 @@
-You can download and use the latest release of `Mirror`
+Download the latest release of `Mirror` [here](https://github.com/LoeiFy/Mirror/raw/master/release/mirror.zip)
 
-Get the latest release [here](https://github.com/LoeiFy/Mirror/raw/master/release/mirror.zip)
-
-### Configure
-
-Open the `index.html`, and modify it
+Get your GitHub API [token](https://github.com/LoeiFy/Mirror/wiki/Token), and modify `index.html`
 
 ```html
 ...
 
 <script>
-/*
-**
-** blog config here
-** if organization repository, set 'organization' to true
-**
-** token should be separated by '#'.
-** example: 5#c31bffc137f44faf7efcs4544da827g7ca2cfeaa
-**
-** muti-authors should be separated by ','. and the user is included in.
-** example: october,author0
-**
-** post order
-** order by create time" or "update time"
-** 'UPDATED_AT' or 'CREATED_AT'
-** order: 'UPDATED_AT'
-**
-**
-** example:
-** window.config = {"order":"CREATED_AT","organization":false,"title":"Mirror","user":"LoeiFy","repository":"Recordum","authors":"","perpage":"7","token":"5#c31bffc137f44faf7efcs4544da827g7ca2cfeaa"}
-**
-*/
-
-window.config = {"order":"CREATED_AT","organization":false,"title":"","user":"","repository":"","authors":"","perpage":"","token":""}
+window.config = {
+  organization: false, // set true, if it is a organization repository issue, default false
+  order: 'UPDATED_AT', // order by create time or update time, 'UPDATED_AT' or 'CREATED_AT'
+  title: 'Mirror', // blog title
+  user: 'LoeiFy', // GitHub usename, required
+  repository: 'Recordum', // GitHub repository name, required
+  authors: 'LoeiFy,author1', // blog muti-authors, should be separated by ','. and the user is included in.
+  ignores: '17,13', // ignore issue IDs
+  host: '', // blog url hostname
+  hash: '', // required
+  perpage: 5, // pagination
+}
 </script>
 
 ...
 ```
 
-Save the `index.html`, push all files to `gh-pages` branch and everything done
+Save the `index.html`, push all files to `gh-pages` branch or `master` branch `docs` path
