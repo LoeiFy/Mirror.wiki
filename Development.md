@@ -1,35 +1,17 @@
-## Start
+## Before start
 
-0. Fork and install modules `$ npm install`
+1. install `falco` global, `$ npm i @fratercula/falco -g`
 
-1. Get your [token](https://github.com/LoeiFy/Mirror/wiki/Token)
+2. fork and install modules `$ npm install`
 
-2. Copy `src/config.sample.js` to `src/config.js`, and set the values
+3. get your [hash](https://github.com/LoeiFy/Mirror/wiki/Get-hash)
+
+4. copy `./index.sample.html` to `./index.html`, and set the config values
 
 ## Development
 
-`ES6` `PostCSS` `GraphQL`
-
-### Dev
-
 ```bash
-$ npm start
-```
-
-local server: http://127.0.0.1:1234
-
-you can change the `port` in `package.json`
-
-### Build
-
-```bash
-$ npm run build
-```
-
-### Test
-
-`ESLint`
-
-```bash
-$ npm t
+$ npm start # start
+$ npm run build # build
+$ npm run lint # lint
 ```
